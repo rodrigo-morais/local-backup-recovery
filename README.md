@@ -24,3 +24,7 @@ Keep the backup store outside the source directory. The starter preserves direct
 ## Next development milestone
 
 Add chunk-level deduplication and a recovery check for interrupted writers, including safe cleanup of objects left behind by incomplete snapshots.
+
+## License
+
+This project is available under the [MIT License](LICENSE).
